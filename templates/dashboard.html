@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block content %}
+<section class="wrap"><h1>Identification Dashboard</h1>
+<div id="banner" class="banner" hidden></div>
+<div class="two">
+<div class="card">
+<div id="drop" class="drop"><p><b>Drag &amp; drop</b> an image here<br>or</p>
+<label class="btn">Upload Image<input id="file" type="file" accept="image/jpeg,image/png,image/bmp,image/webp" hidden></label>
+<button class="btn ghost" id="camBtn" type="button">Use Webcam</button></div>
+<div id="camBox" hidden><video id="video" autoplay playsinline muted></video><br><button class="btn" id="snap" type="button">Capture</button> <button class="btn ghost" id="camOff" type="button">Close camera</button></div>
+<div id="stage" class="stage" hidden><img id="preview" alt="Preview"><canvas id="overlay"></canvas></div>
+<p><button class="btn" id="go" disabled>Identify Face</button> <button class="btn ghost" id="reset">Reset</button></p>
+<div id="loading" class="loading" hidden><div class="spin"></div> Analysing&hellip;</div>
+</div>
+<div class="card"><h3>Result</h3><div id="status" class="pill">Waiting for an image</div><div id="results"><p class="muted">Results appear here.</p></div>
+<p class="muted small">Similarity is a cosine score between face embeddings. It is <b>not</b> a probability of being correct.</p></div>
+</div></section>
+{% endblock %}

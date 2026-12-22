@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block content %}
+<section class="wrap"><h1>Player Gallery</h1>
+<p class="muted">Generated automatically from the <code>dataset</code> folder. A player is marked <b>Trained</b> only if the saved model includes them.</p>
+<div class="grid f4">
+{% for c in cards %}<div class="card pc">
+{% if c.cover %}<img src="/dataset-image/{{ c.folder }}/{{ c.cover }}" alt="{{ c.name }}">{% else %}<div class="ph">No photo</div>{% endif %}
+<h3>{{ c.name }}</h3><p>{{ c.count }} training image{{ '' if c.count==1 else 's' }}</p>
+<span class="pill {{ 'ok' if c.trained else 'warn' }}">{{ 'Trained' if c.trained else 'Not trained' }}</span></div>
+{% else %}<p>No players yet.</p>{% endfor %}</div></section>{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block content %}
+<section class="wrap"><h1>Admin &middot; Model Management</h1>
+<div class="grid f3">
+<div class="card"><h3>Availability</h3><span class="pill {{ 'ok' if s.model_ready else 'warn' }}">{{ 'Model ready' if s.model_ready else 'Model not trained' }}</span>
+<p>Pretrained face models: <b>{{ 'present' if s.weights else 'missing' }}</b></p>
+{% if not s.weights %}<button class="btn" id="dlBtn">Download models</button>{% endif %}</div>
+<div class="card"><h3>Train</h3><button class="btn" id="trainBtn">{{ 'Retrain Model' if s.model_ready else 'Train Model' }}</button>
+<div class="bar"><div id="barIn"></div></div><p id="trainMsg" class="muted small">Idle</p></div>
+<div class="card"><h3>Add training photos</h3><form id="upForm"><input name="player" list="pl" placeholder="Player name" required>
+<datalist id="pl">{% for p in overview %}<option value="{{ p.name }}">{% endfor %}</datalist>
+<input type="file" name="images" accept="image/*" multiple required><button class="btn" type="submit">Upload</button></form><p id="upMsg" class="muted small"></p></div></div>
+<div class="card"><h3>Dataset overview</h3><table><tr><th>Player</th><th>Images</th></tr>
+{% for p in overview %}<tr><td>{{ p.name }}</td><td>{{ p.images|length }}</td></tr>{% endfor %}</table>
+<p class="muted small">Tip: aim for 15+ clear photos per player, with different angles and lighting. Only add photos you have the right to use.</p></div></section>{% endblock %}

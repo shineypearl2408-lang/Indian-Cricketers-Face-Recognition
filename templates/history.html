@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}
+<section class="wrap"><h1>Prediction History</h1>
+<p><button class="btn danger" id="clearHist">Clear history &amp; uploaded images</button></p>
+<div class="card" style="overflow:auto"><table><tr><th>Image</th><th>Player</th><th>Similarity</th><th>Status</th><th>Date &amp; time</th></tr>
+{% for r in rows %}<tr><td><img class="thumb" src="/uploads/{{ r.image }}" alt=""></td><td>{{ r.player }}</td><td>{{ r.similarity if r.similarity is not none else '-' }}</td><td>{{ r.status }}</td><td>{{ r.created }}</td></tr>
+{% else %}<tr><td colspan="5" class="muted">No predictions yet.</td></tr>{% endfor %}</table></div></section>{% endblock %}

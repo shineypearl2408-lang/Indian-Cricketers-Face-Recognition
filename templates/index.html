@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero"><div class="hero-in">
+<p class="eyebrow">Machine Learning &middot; Computer Vision</p>
+<h1>Indian Cricket Team Member<br><span class="grad">Face Identification</span></h1>
+<p class="lead">Upload a photo and the system detects each face, extracts a 128-number facial embedding, and matches it against trained players. If nobody matches well enough, it says <b>Unknown Person</b> instead of guessing.</p>
+<a class="btn" href="/dashboard">Start Identification &rarr;</a> <a class="btn ghost" href="/about">About the project</a>
+</div></section>
+<section class="wrap"><h2>About Project</h2>
+<p>A classification system that names the person in an input image using only facial features. It is trained on photos of selected Indian cricketers and rejects faces it does not know.</p>
+<h2>How It Works</h2>
+<div class="grid steps">
+<div class="card"><b>1</b><h3>Preprocess</h3><p>Decode, validate and resize the image.</p></div>
+<div class="card"><b>2</b><h3>Detect</h3><p>YuNet finds every face and 5 landmarks.</p></div>
+<div class="card"><b>3</b><h3>Extract</h3><p>Face is aligned and SFace produces a 128-d embedding.</p></div>
+<div class="card"><b>4</b><h3>Classify</h3><p>A linear SVM picks the most likely player.</p></div>
+<div class="card"><b>5</b><h3>Verify</h3><p>Cosine similarity to that player's training faces must pass a threshold, else Unknown.</p></div></div>
+<h2>Technology Stack</h2>
+<div class="chips"><span>Python</span><span>Flask</span><span>OpenCV</span><span>YuNet</span><span>SFace</span><span>scikit-learn SVM</span><span>NumPy</span><span>Pillow</span><span>SQLite</span><span>HTML/CSS/JS</span></div>
+<h2>Features</h2>
+<div class="grid f3"><div class="card"><h3>Multi-face</h3><p>Identifies every face in a photo with bounding boxes.</p></div>
+<div class="card"><h3>Unknown rejection</h3><p>Low-similarity faces are never forced onto a player.</p></div>
+<div class="card"><h3>Train in browser</h3><p>Add photos and train from the Admin page.</p></div>
+<div class="card"><h3>Webcam</h3><p>Capture directly from your camera.</p></div>
+<div class="card"><h3>History</h3><p>Past results stored locally, clearable anytime.</p></div>
+<div class="card"><h3>Private</h3><p>Images never leave your computer.</p></div></div></section>
+{% endblock %}

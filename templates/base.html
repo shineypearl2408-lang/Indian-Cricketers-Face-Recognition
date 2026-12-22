@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Cricket Face ID{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head><body>
+<nav class="nav"><a class="brand" href="/">&#127951; Cricket<span>FaceID</span></a>
+<button class="burger" onclick="document.querySelector('.links').classList.toggle('open')">&#9776;</button>
+<div class="links">
+{% for href,key,label in [('/','home','Home'),('/dashboard','dashboard','Identify'),('/players','players','Players'),('/model','model','Model'),('/history','history','History'),('/about','about','About'),('/admin','admin','Admin')] %}
+<a href="{{ href }}" class="{{ 'active' if page==key }}">{{ label }}</a>{% endfor %}
+</div></nav>
+<main>{% block content %}{% endblock %}</main>
+<footer class="footer">Indian Cricket Team Face Identification &middot; Machine Learning &amp; Computer Vision project &middot; All processing happens on your computer.</footer>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body></html>

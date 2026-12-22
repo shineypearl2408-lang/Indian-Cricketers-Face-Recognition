@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block content %}
+<section class="wrap"><h1>About the Project</h1>
+<div class="card"><h3>Introduction</h3><p>Face identification maps a face image to a person's identity. This project does so for selected Indian cricketers using classical computer vision and machine learning.</p></div>
+<div class="card"><h3>Problem statement</h3><p>Given an input image, detect faces, extract facial features, compare them with trained representations and output the player's name, or "Unknown Person" when confidence is insufficient.</p></div>
+<div class="card"><h3>Objectives</h3><ul><li>Detect and crop faces reliably.</li><li>Extract discriminative embeddings.</li><li>Train and evaluate a classifier.</li><li>Reject unknown people.</li><li>Provide a usable web interface.</li></ul></div>
+<div class="card"><h3>Methodology</h3><p>Image &rarr; preprocessing &rarr; YuNet detection &rarr; landmark alignment &amp; crop &rarr; SFace embedding &rarr; SVM classification &rarr; cosine-similarity verification &rarr; result.</p></div>
+<div class="card"><h3>Architecture</h3><p>Browser (HTML/CSS/JS) &harr; Flask REST API &harr; OpenCV + scikit-learn pipeline &harr; SQLite history, joblib model file, local dataset folders.</p></div>
+<div class="card"><h3>Applications</h3><p>Photo organisation, media tagging, attendance-style systems, learning resource for computer vision.</p></div>
+<div class="card"><h3>Limitations</h3><ul><li>Accuracy depends heavily on the quantity and variety of training photos.</li><li>Look-alikes, heavy occlusion, extreme pose or low light reduce accuracy.</li><li>The similarity score is not a calibrated probability.</li><li>Face recognition can show demographic bias; do not use it for high-stakes decisions.</li><li>Only people in the dataset can be recognised.</li></ul></div>
+<div class="card"><h3>Future enhancements</h3><p>Probability calibration, larger embedding models, video input, liveness checks, per-player threshold tuning.</p></div></section>{% endblock %}
