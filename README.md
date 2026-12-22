@@ -2,7 +2,7 @@
 
 ### AI-Based Cricket Player Identification Using Python, Computer Vision and Machine Learning
 
-**Live Website:** [Open Cricket Vision](https://indian-cricketers-face-recognition-d9oi cbeu9pth3u8w7px2v.streamlit.app/)
+**Live Website:** [Open Cricket Vision](https://indian-cricketers-face-recognition-d9oiicbeu9pth3u8w7px2v.streamlit.app/)
 
 ## Project Overview
 
