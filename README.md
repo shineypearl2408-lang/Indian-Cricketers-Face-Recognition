@@ -1,39 +1,155 @@
-# Indian Cricket Team Face Identification
+# Indian Cricket Team Face Recognition System
 
-Upload a photo -> faces are detected -> each face is matched against trained players -> result shown on the website.
-Everything runs on your own computer. No photos are sent anywhere.
+### AI-Based Cricket Player Identification Using Python, Computer Vision and Machine Learning
 
-## Quick start (Windows)
-1. Right-click the ZIP -> **Extract All**.
-2. Install Python 3.10-3.12 from python.org if you don't have it (**tick "Add python.exe to PATH"**).
-3. Double-click **START_HERE.bat** (first time: installs everything, needs internet; takes a few minutes).
-   Next times, double-click **run.bat**.
-4. Your browser opens the website. Keep the black window open while using it.
+**Live Website:** [Open Cricket Vision](https://indian-cricketers-face-recognition-d9oi cbeu9pth3u8w7px2v.streamlit.app/)
 
-## IMPORTANT: you must add photos first
-This ZIP contains **no player photos** (no legally redistributable cricketer dataset could be bundled).
-1. Open **Admin** in the website.
-2. Type a player name (e.g. *Virat Kohli*), pick 15+ clear photos of him, press **Upload**. Repeat for at least 2 players.
-   (Or copy photos into `dataset/Virat_Kohli/` etc.)
-3. Press **Train Model** and wait for 100%.
-4. Go to **Identify**, upload or drag an image, press **Identify Face**.
+## Project Overview
 
-Only use photos you are allowed to use (e.g. Kaggle datasets whose licence permits it).
+The Indian Cricket Team Face Recognition System is an AI-based web application designed to identify Indian cricket players from uploaded photographs.
 
-## Reading results
-* Green box = recognised. Orange box = **Unknown Person** (no trained player matched well enough).
-* "Similarity" is a cosine score between face embeddings, NOT a probability.
+The system uses computer vision and machine learning techniques to detect human faces, extract facial features and compare them against a trained database of cricket players.
 
-## Troubleshooting
-* **Python not found** -> install Python and tick "Add to PATH", rerun.
-* **Install failed** -> check internet, rerun setup.bat.
-* **Model not trained** -> Admin -> add photos -> Train Model.
-* **Pretrained models missing** -> Admin -> Download models (needs internet once).
-* **Port busy** -> the app automatically picks the next free port; read the URL in the black window.
-* **Too few usable faces** -> each player needs 3+ photos where a face is clearly visible.
-* **Clear everything** -> History page -> Clear button.
+Using OpenCV's YuNet face detector, SFace face recognition model and a trained machine learning classifier, the application identifies known players and displays the corresponding names with similarity scores.
 
-## Technical notes
-Detector: OpenCV YuNet. Embedding: OpenCV SFace (128-d). Classifier: linear SVM (scikit-learn).
-Unknown rejection: cosine similarity to the predicted player's training faces must be >= 0.363.
-Pretrained weights come from the OpenCV Model Zoo and are downloaded by setup.bat.
+The system also identifies unknown individuals when their facial features do not sufficiently match any trained player.
+
+## Objectives
+
+- Develop an AI-based system to identify Indian cricket players.
+- Detect multiple faces from uploaded cricket photographs.
+- Extract facial features using deep learning-based face recognition.
+- Train a machine learning model using cricket player images.
+- Match detected faces against trained player data.
+- Identify unknown individuals when no reliable match is found.
+- Provide an interactive web interface for face identification.
+
+## Key Features
+
+1. **Image Upload** – Upload cricket photographs in JPG, JPEG, PNG, BMP and WEBP formats.
+2. **Face Detection** – Detect multiple faces in a single photograph using OpenCV YuNet.
+3. **Face Recognition** – Extract facial embeddings using the SFace recognition model.
+4. **Player Identification** – Match detected faces against trained Indian cricket players.
+5. **Unknown Face Detection** – Identify individuals who do not meet the required similarity threshold.
+6. **Similarity Score** – Display the matching score for each detected face.
+7. **Visual Results** – Highlight detected faces with bounding boxes and predicted player names.
+8. **Model Training** – Train the recognition system using player-specific image datasets.
+9. **Interactive Dashboard** – Provide a user-friendly interface through Streamlit.
+10. **Result Management** – View recognition results and clear previous results.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Application development |
+| Streamlit | Web application interface |
+| OpenCV | Image processing and face detection |
+| YuNet | Face detection |
+| SFace | Facial feature extraction and recognition |
+| NumPy | Numerical operations and image processing |
+| Scikit-learn | Machine learning classification |
+| Joblib | Model serialization and loading |
+| HTML | Frontend structure |
+| CSS | Website styling |
+| JavaScript | Frontend interactions |
+| Flask | Web application backend for the redesigned interface |
+
+## Methodology
+
+The application follows these steps:
+
+1. Upload a cricket photograph.
+2. Read and preprocess the uploaded image.
+3. Detect faces using the YuNet face detection model.
+4. Extract facial embeddings using the SFace recognition model.
+5. Compare extracted facial features with trained player data.
+6. Apply the trained machine learning classifier.
+7. Calculate similarity scores for the detected faces.
+8. Compare the similarity scores against the defined threshold.
+9. Identify known players or classify unmatched faces as unknown.
+10. Display the annotated image with predicted names and similarity scores.
+
+### Face Recognition Threshold
+
+The system uses a cosine similarity threshold of **0.363** for unknown-face rejection.
+
+- Similarity score ≥ 0.363: The face can be accepted as a trained player match, subject to the classifier prediction.
+- Similarity score < 0.363: The face is classified as an Unknown Person.
+
+The similarity score represents a model matching score, not a probability of identification accuracy.
+
+## Project Structure
+
+```text
+Indian-Cricketers-Face-Recognition/
+│
+├── app.py
+├── streamlit_app.py
+├── train_model.py
+├── config.py
+├── requirements.txt
+├── README.md
+│
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── main.js
+│
+├── templates/
+│   ├── base.html
+│   ├── index.html
+│   ├── dashboard.html
+│   ├── players.html
+│   ├── history.html
+│   ├── admin.html
+│   ├── about.html
+│   └── model_info.html
+│
+├── dataset/
+│   └── Player_Name/
+│       └── player_images
+│
+├── models/
+│   └── trained_model_files
+│
+└── utils/
+    └── face recognition and prediction modules
+```
+
+## Deployment
+
+The application is deployed using **Streamlit Community Cloud**, with its source code maintained on GitHub.
+
+**Live Application:** [Try Cricket Vision](https://indian-cricketers-face-recognition-d9oi cbeu9pth3u8w7px2v.streamlit.app/)
+
+**Source Code:** [View GitHub Repository](https://github.com/shineypearl2408-lang/Indian-Cricketers-Face-Recognition)
+
+## Future Enhancements
+
+- Expand the dataset with more Indian and international cricket players.
+- Improve face recognition accuracy under different lighting conditions.
+- Support real-time face recognition through live video.
+- Implement advanced facial feature extraction techniques.
+- Add player profile information and career statistics.
+- Improve recognition performance for group photographs.
+- Develop a more detailed analytics dashboard.
+- Enhance model performance with larger and more diverse datasets.
+
+## Project Information
+
+**Project Title:** Indian Cricket Team Face Recognition System
+
+**Domain:** Artificial Intelligence, Computer Vision and Machine Learning
+
+**Development Tools:** Python, VS Code and Streamlit
+
+**Face Detection:** OpenCV YuNet
+
+**Face Recognition:** OpenCV SFace
+
+**Machine Learning:** Scikit-learn
+
+**Deployment Platform:** Streamlit Community Cloud
+
+**Repository:** GitHub
