@@ -1,0 +1,2351 @@
+{
+  "created": "2026-12-20 20:54:50",
+  "players": {
+    "Aashish Kapoor": 25,
+    "Aavishkar Salvi": 23,
+    "Abey Kuruvilla": 24,
+    "Abhijit Kale": 21,
+    "Abhimanyu Mithun": 25,
+    "Abhishek Nayar": 25,
+    "Ajay Jadeja": 25,
+    "Ajay Ratra": 25,
+    "Ajay Sharma": 24,
+    "Ajinkya Rahane": 25,
+    "Ajit Agarkar": 23,
+    "Ajit Wadekar": 25,
+    "Amay Khurasiya": 23,
+    "Ambati Rayudu": 25,
+    "Amit Bhandari": 25,
+    "Amit Mishra": 25,
+    "Amita Sharma": 20,
+    "Amrita Pratapsinh Shinde": 20,
+    "Anagha Deshpande": 19,
+    "Anil Kumble1": 25,
+    "Anshuman Gaekwad": 25,
+    "Archana Das": 20,
+    "Arshad Ayub": 25,
+    "Arun Lal": 25,
+    "Arundhati Kirkire": 13,
+    "Asha Rawat": 20,
+    "Ashish Nehra1": 25,
+    "Ashok Dinda": 25,
+    "Ashok Malhotra": 24,
+    "Ashok Mankad": 23,
+    "Ashok Patel": 25,
+    "Atul Bedade": 24,
+    "Atul Wassan": 25,
+    "Avesh Khan": 25,
+    "Axar Patel": 25,
+    "B. S. Chandrasekhar": 23,
+    "Babita Mandlik": 20,
+    "Balwinder Sandhu": 25,
+    "Barinder Sran": 25,
+    "Beas Sarkar": 18,
+    "Bharat Arun": 25,
+    "Bharath Reddy": 25,
+    "Bhupinder Singh, Sr": 24,
+    "Bhuvneshwar Kumar": 25,
+    "Bindeshwari Goyal": 19,
+    "Bishan Singh Bedi": 24,
+    "Brijesh Patel": 24,
+    "Challuru Prathyusha": 17,
+    "Chandrakant Pandit": 24,
+    "Chetan Chauhan": 25,
+    "Chetan Sakariya": 25,
+    "Chetan Sharma": 25,
+    "Cheteshwar Pujara": 25,
+    "Dayalan Hemalatha": 20,
+    "Debashish Mohanty": 24,
+    "Deep Dasgupta": 21,
+    "Deepak Chahar": 25,
+    "Deepak Hooda": 25,
+    "Deepti Sharma": 20,
+    "Devang Gandhi": 21,
+    "Devika Palshikar": 19,
+    "Devika Vaidya": 18,
+    "Dhawal Kulkarni": 25,
+    "Diana David": 19,
+    "Dilip Doshi": 25,
+    "Dilip Vengsarkar": 25,
+    "Dinesh Karthik": 25,
+    "Dinesh Mongia": 24,
+    "Dodda Ganesh": 25,
+    "Eknath Solkar": 23,
+    "Ekta Bisht": 20,
+    "Faiz Fazal": 24,
+    "Farokh Engineer": 24,
+    "Gagan Khoda": 22,
+    "Gautam Gambhir": 25,
+    "Ghulam Parkar": 20,
+    "Gopal Bose": 23,
+    "Gopal Sharma": 23,
+    "Gouher Sultana": 19,
+    "Gundappa Viswanath": 25,
+    "Gurkeerat Singh": 24,
+    "Gursharan Singh": 24,
+    "Gyanendra Pandey": 20,
+    "Harbhajan Singh1": 24,
+    "Hardik Pandya": 50,
+    "Harleen Deol": 20,
+    "Harmanpreet Kaur": 20,
+    "Harvinder Singh": 24,
+    "Hemang Badani": 23,
+    "Hrishikesh Kanitkar": 24,
+    "Irfan Pathan": 25,
+    "Ishan Kishan": 25,
+    "Ishant Sharma": 25,
+    "Jacob Martin": 25,
+    "Jai Yadav": 23,
+    "Jasprit Bumrah": 50,
+    "Jatin Paranjpe": 23,
+    "Javagal Srinath": 24,
+    "Jaya Sharma": 20,
+    "Jayant Yadav": 25,
+    "Jaydev Unadkat": 25,
+    "Jemimah Rodrigues": 20,
+    "Jhulan Goswami": 19,
+    "Joginder Sharma": 24,
+    "KL Rahul": 50,
+    "Kapil Dev": 25,
+    "Karn Sharma": 25,
+    "Karsan Ghavri": 25,
+    "Karu Jain": 19,
+    "Karun Nair": 25,
+    "Kavita Roy": 19,
+    "Kedar Jadhav": 25,
+    "Khaleel Ahmed": 25,
+    "Kiran More": 25,
+    "Kirti Azad": 25,
+    "Krishnappa Gowtham": 25,
+    "Krunal Pandya": 25,
+    "Kuldeep Yadav": 24,
+    "Lakshmipathy Balaji": 25,
+    "Lalchand Rajput": 25,
+    "Laxman Sivaramakrishnan": 25,
+    "Laxmi Ratan Shukla": 25,
+    "M. S. K. Prasad": 25,
+    "M. Venkataramana": 18,
+    "M.S. Dhoni1": 24,
+    "MS Dhoni": 24,
+    "Madan Lal": 23,
+    "Madhuri Mehta": 20,
+    "Mamata Kanojia": 18,
+    "Maninder Singh": 25,
+    "Manish Pandey": 25,
+    "Manoj Prabhakar": 25,
+    "Manoj Tiwary": 25,
+    "Manpreet Gony": 25,
+    "Mansi Joshi": 20,
+    "Mayank Agarwal": 25,
+    "Meghna Singh": 20,
+    "Mohammad Azharuddin": 25,
+    "Mohammad Kaif": 25,
+    "Mohammed Shami": 25,
+    "Mohammed Siraj": 25,
+    "Mohinder Amarnath": 24,
+    "Mohit Sharma": 25,
+    "Mona Meshram": 19,
+    "Monica Patel": 20,
+    "Monica Sumra": 20,
+    "Munaf Patel": 25,
+    "Murali Kartik": 25,
+    "Murali Vijay": 25,
+    "Naman Ojha": 25,
+    "Narendra Hirwani": 25,
+    "Navdeep Saini": 25,
+    "Navjot Singh Sidhu": 25,
+    "Nayan Mongia": 24,
+    "Neha Tanwar": 20,
+    "Nidhi Buley": 20,
+    "Nikhil Chopra": 24,
+    "Nilesh Kulkarni": 24,
+    "Niranjana Nagarajan": 20,
+    "Nitish Rana": 25,
+    "Noel David": 24,
+    "Nooshin Al Khadeer": 18,
+    "Nuzhat Parween": 20,
+    "Pankaj Dharmani": 23,
+    "Pankaj Singh": 25,
+    "Paras Mhambrey": 24,
+    "Parthasarathy Sharma": 23,
+    "Parthiv Patel": 25,
+    "Parvez Rasool": 24,
+    "Piyush Chawla": 25,
+    "Pochiah Krishnamurthy": 23,
+    "Pooja Vastrakar": 17,
+    "Poonam Raut": 20,
+    "Poonam Yadav": 20,
+    "Pragyan Ojha": 25,
+    "Prashant Vaidya": 25,
+    "Prasidh Krishna": 25,
+    "Praveen Kumar": 25,
+    "Pravin Amre": 25,
+    "Preeti Bose": 19,
+    "Preeti Dimri": 20,
+    "Prithvi Shaw": 24,
+    "Priya Punia": 20,
+    "Priyanka Roy": 20,
+    "R. P. Singh": 25,
+    "Radha Yadav": 20,
+    "Rahul Chahar": 25,
+    "Rahul Dravid2": 25,
+    "Rahul Sanghvi": 24,
+    "Rahul Sharma": 24,
+    "Rajesh Chauhan": 24,
+    "Rajeshwari Gayakwad": 20,
+    "Rajeshwari Goyal": 20,
+    "Rajinder Ghai": 23,
+    "Raju Kulkarni": 24,
+    "Raman Lamba": 25,
+    "Ramesh Powar": 25,
+    "Randhir Singh": 20,
+    "Rasanara Parwin": 18,
+    "Rashid Patel": 22,
+    "Ravi Bishnoi": 25,
+    "Ravi Kalpana": 19,
+    "Ravichandran Ashwin": 24,
+    "Ravindra Jadeja": 25,
+    "Reema Malhotra": 20,
+    "Reetinder Singh Sodhi": 24,
+    "Renuka Singh": 20,
+    "Richa Ghosh": 20,
+    "Rishabh Pant": 50,
+    "Rishi Dhawan": 25,
+    "Ritu Dhrub": 19,
+    "Robin Singh": 25,
+    "Robin Uthappa": 25,
+    "Roger Binny": 24,
+    "Rohan Gavaskar": 25,
+    "Rohit Sharma": 24,
+    "Rumeli Dhar": 20,
+    "Ruturaj Gaikwad": 25,
+    "S. Sreesanth": 24,
+    "Saba Karim": 25,
+    "Sabbhineni Meghana": 18,
+    "Sachin Tendulkar": 25,
+    "Sadagoppan Ramesh": 25,
+    "Sadanand Viswanath": 24,
+    "Sairaj Bahutule": 25,
+    "Salil Ankola": 24,
+    "Samantha Lobatto": 20,
+    "Sameer Dighe": 25,
+    "Sandeep Patil": 25,
+    "Sanjay Bangar": 24,
+    "Sanjay Manjrekar": 24,
+    "Sanjay Raul": 24,
+    "Sanjeev Sharma": 24,
+    "Sanju Samson": 25,
+    "Saradindu Mukherjee": 23,
+    "Sarandeep Singh": 23,
+    "Saurabh Tiwary": 25,
+    "Seema Pujare": 19,
+    "Shafali Verma": 20,
+    "Shahbaz Ahmed": 25,
+    "Shardul Thakur": 25,
+    "Shikha Pandey": 20,
+    "Shikhar Dhawan": 25,
+    "Shilpa Gupta": 15,
+    "Shiv Sunder Das": 25,
+    "Shivam Dube": 23,
+    "Shivlal Yadav": 25,
+    "Shreyas Iyer": 25,
+    "Shubhlakshmi Sharma": 20,
+    "Shubman Gill": 24,
+    "Siddarth Kaul": 25,
+    "Simran Bahadur": 20,
+    "Smriti Mandhana": 20,
+    "Sneh Rana": 19,
+    "Sneha Deepthi": 20,
+    "Snehal Pradhan": 20,
+    "Soni Yadav": 17,
+    "Soniya Dabir": 20,
+    "Sourav Ganguly1": 24,
+    "Sravanthi Naidu": 20,
+    "Sridharan Sriram": 25,
+    "Srinivasaraghavan Venkataraghavan": 24,
+    "Stuart Binny": 25,
+    "Subramaniam Badrinath": 25,
+    "Subroto Banerjee": 22,
+    "Sudeep Tyagi": 25,
+    "Sudhakar Rao": 25,
+    "Sudhir Naik": 25,
+    "Sujith Somasunder": 25,
+    "Sukanya Parida": 18,
+    "Sulakshana Naik": 20,
+    "Sunetra Paranjpe": 19,
+    "Sunil Gavaskar": 25,
+    "Sunil Joshi": 24,
+    "Suresh Raina": 25,
+    "Surinder Amarnath": 25,
+    "Surinder Khanna": 25,
+    "Suru Nayak": 23,
+    "Suryakumar Yadav": 24,
+    "Sushma Verma": 20,
+    "Swagatika Rath": 18,
+    "Syed Abid Ali": 25,
+    "Syed Kirmani": 24,
+    "T. A. Sekhar": 21,
+    "T. E. Srinivasan": 25,
+    "T. Natarajan": 25,
+    "Taniya Bhatia": 18,
+    "Thirunavukkarasu Kumaran": 24,
+    "Thirush Kamini": 19,
+    "Tinu Yohannan": 25,
+    "Umesh Yadav": 25,
+    "Utpal Chatterjee": 25,
+    "V. B. Chandrasekhar": 25,
+    "V. R. V. Singh": 24,
+    "V. V. S. Laxman": 25,
+    "Varsha Raffel": 20,
+    "Varun Aaron": 25,
+    "Veda Krishnamurthy": 20,
+    "Vellaswamy Vanitha": 18,
+    "Venkatapathy Raju": 24,
+    "Venkatesh Iyer": 21,
+    "Venkatesh Prasad": 25,
+    "Vijay Bharadwaj": 25,
+    "Vijay Dahiya": 25,
+    "Vijay Shankar": 24,
+    "Vijay Yadav": 24,
+    "Vikram Rathour": 25,
+    "Vinay Kumar": 23,
+    "Vinod Kambli": 25,
+    "Virat Kohli": 51,
+    "Virender Sehwag2": 24,
+    "Vivek Razdan": 24,
+    "Washington Sundar": 25,
+    "Wasim Jaffer": 25,
+    "Woorkeri Raman": 23,
+    "Wriddhiman Saha": 25,
+    "Yalaka Venugopal Rao": 25,
+    "Yashpal Sharma": 25,
+    "Yastika Bhatia": 17,
+    "Yograj Singh": 25,
+    "Yusuf Pathan": 25,
+    "Yuvraj Singh1": 25,
+    "Yuzvendra Chahal": 25,
+    "Zaheer Khan1": 24
+  },
+  "dropped_players": [],
+  "total_images": 7818,
+  "faces_used": 7617,
+  "skipped": [
+    "Aavishkar Salvi/Image_18.jpeg: no face found",
+    "Abhijit Kale/Image_11.jpg: no face found",
+    "Abhijit Kale/Image_21.jpg: no face found",
+    "Abhijit Kale/Image_24.jpg: no face found",
+    "Abhijit Kale/Image_7.jpg: no face found",
+    "Ajay Sharma/Image_21.jpg: no face found",
+    "Ajit Agarkar/Image_1.jpg: no face found",
+    "Amay Khurasiya/Image_14.jpg: no face found",
+    "Amay Khurasiya/Image_21.jpg: no face found",
+    "Anagha Deshpande/Image_9.png: no face found",
+    "Arundhati Kirkire/Image_11.jpg: no face found",
+    "Arundhati Kirkire/Image_12.jpg: no face found",
+    "Arundhati Kirkire/Image_19.jpg: no face found",
+    "Arundhati Kirkire/Image_4.jpg: no face found",
+    "Arundhati Kirkire/Image_5.jpg: no face found",
+    "Arundhati Kirkire/Image_8.jpg: no face found",
+    "Arundhati Kirkire/Image_9.jpg: no face found",
+    "Ashok Malhotra/Image_13.jpg: no face found",
+    "Ashok Mankad/Image_15.jpg: no face found",
+    "Ashok Mankad/Image_24.jpg: no face found",
+    "Atul Bedade/Image_20.jpg: no face found",
+    "B. S. Chandrasekhar/Image_15.jpg: no face found",
+    "B. S. Chandrasekhar/Image_21.jpg: no face found",
+    "Beas Sarkar/Image_13.jpg: no face found",
+    "Beas Sarkar/Image_14.jpg: no face found",
+    "Bhupinder Singh, Sr/Image_22.jpg: no face found",
+    "Bindeshwari Goyal/Image_13.jpg: no face found",
+    "Bishan Singh Bedi/Image_10.jpg: no face found",
+    "Brijesh Patel/Image_19.jpg: no face found",
+    "Challuru Prathyusha/Image_12.jpg: no face found",
+    "Challuru Prathyusha/Image_16.jpg: no face found",
+    "Challuru Prathyusha/Image_19.jpg: no face found",
+    "Chandrakant Pandit/Image_9.jpg: no face found",
+    "Debashish Mohanty/Image_25.jpg: no face found",
+    "Deep Dasgupta/Image_10.jpg: no face found",
+    "Deep Dasgupta/Image_12.jpg: no face found",
+    "Deep Dasgupta/Image_13.jpg: no face found",
+    "Deep Dasgupta/Image_6.jpg: no face found",
+    "Devang Gandhi/Image_1.jpg: no face found",
+    "Devang Gandhi/Image_20.jpg: no face found",
+    "Devang Gandhi/Image_24.jpg: no face found",
+    "Devika Palshikar/Image_10.jpg: no face found",
+    "Devika Vaidya/Image_18.jpg: no face found",
+    "Diana David/Image_13.png: no face found",
+    "Eknath Solkar/Image_2.jpeg: no face found",
+    "Eknath Solkar/Image_25.jpg: no face found",
+    "Faiz Fazal/Image_15.jpg: no face found",
+    "Farokh Engineer/Image_7.jpg: no face found",
+    "Gagan Khoda/Image_19.jpg: no face found",
+    "Gagan Khoda/Image_21.jpg: no face found"
+  ],
+  "skipped_count": 201,
+  "metrics": {
+    "accuracy": 0.8684,
+    "test_samples": 3047,
+    "per_class": {
+      "Aashish Kapoor": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Aavishkar Salvi": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 9.0
+      },
+      "Abey Kuruvilla": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "Abhijit Kale": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1-score": 0.875,
+        "support": 8.0
+      },
+      "Abhimanyu Mithun": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Abhishek Nayar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Ajay Jadeja": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Ajay Ratra": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Ajay Sharma": {
+        "precision": 0.4666666666666667,
+        "recall": 0.7,
+        "f1-score": 0.56,
+        "support": 10.0
+      },
+      "Ajinkya Rahane": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Ajit Agarkar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 9.0
+      },
+      "Ajit Wadekar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Amay Khurasiya": {
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.875,
+        "support": 9.0
+      },
+      "Ambati Rayudu": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Amit Bhandari": {
+        "precision": 0.8571428571428571,
+        "recall": 0.6,
+        "f1-score": 0.7058823529411765,
+        "support": 10.0
+      },
+      "Amit Mishra": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Amita Sharma": {
+        "precision": 0.6666666666666666,
+        "recall": 0.75,
+        "f1-score": 0.7058823529411765,
+        "support": 8.0
+      },
+      "Amrita Pratapsinh Shinde": {
+        "precision": 0.5833333333333334,
+        "recall": 0.875,
+        "f1-score": 0.7,
+        "support": 8.0
+      },
+      "Anagha Deshpande": {
+        "precision": 0.36363636363636365,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.4444444444444444,
+        "support": 7.0
+      },
+      "Anil Kumble1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Anshuman Gaekwad": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Archana Das": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 8.0
+      },
+      "Arshad Ayub": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Arun Lal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Arundhati Kirkire": {
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1-score": 0.6,
+        "support": 5.0
+      },
+      "Asha Rawat": {
+        "precision": 0.6153846153846154,
+        "recall": 1.0,
+        "f1-score": 0.7619047619047619,
+        "support": 8.0
+      },
+      "Ashish Nehra1": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "Ashok Dinda": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Ashok Malhotra": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "Ashok Mankad": {
+        "precision": 0.875,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.8235294117647058,
+        "support": 9.0
+      },
+      "Ashok Patel": {
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1-score": 0.5454545454545454,
+        "support": 10.0
+      },
+      "Atul Bedade": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Atul Wassan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Avesh Khan": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 10.0
+      },
+      "Axar Patel": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "B. S. Chandrasekhar": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1-score": 0.9473684210526315,
+        "support": 9.0
+      },
+      "Babita Mandlik": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      },
+      "Balwinder Sandhu": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Barinder Sran": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Beas Sarkar": {
+        "precision": 0.5555555555555556,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.625,
+        "support": 7.0
+      },
+      "Bharat Arun": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Bharath Reddy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Bhupinder Singh, Sr": {
+        "precision": 0.5714285714285714,
+        "recall": 0.4,
+        "f1-score": 0.47058823529411764,
+        "support": 10.0
+      },
+      "Bhuvneshwar Kumar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Bindeshwari Goyal": {
+        "precision": 0.2222222222222222,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.25,
+        "support": 7.0
+      },
+      "Bishan Singh Bedi": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Brijesh Patel": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 10.0
+      },
+      "Challuru Prathyusha": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9230769230769231,
+        "support": 7.0
+      },
+      "Chandrakant Pandit": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 10.0
+      },
+      "Chetan Chauhan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Chetan Sakariya": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Chetan Sharma": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Cheteshwar Pujara": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Dayalan Hemalatha": {
+        "precision": 0.8571428571428571,
+        "recall": 0.75,
+        "f1-score": 0.8,
+        "support": 8.0
+      },
+      "Debashish Mohanty": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1-score": 0.8571428571428571,
+        "support": 10.0
+      },
+      "Deep Dasgupta": {
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1-score": 0.7142857142857143,
+        "support": 8.0
+      },
+      "Deepak Chahar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Deepak Hooda": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Deepti Sharma": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1-score": 0.9411764705882353,
+        "support": 8.0
+      },
+      "Devang Gandhi": {
+        "precision": 0.7,
+        "recall": 0.875,
+        "f1-score": 0.7777777777777778,
+        "support": 8.0
+      },
+      "Devika Palshikar": {
+        "precision": 0.23076923076923078,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.3,
+        "support": 7.0
+      },
+      "Devika Vaidya": {
+        "precision": 0.5,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.5882352941176471,
+        "support": 7.0
+      },
+      "Dhawal Kulkarni": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Diana David": {
+        "precision": 0.5,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.5882352941176471,
+        "support": 7.0
+      },
+      "Dilip Doshi": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Dilip Vengsarkar": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Dinesh Karthik": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Dinesh Mongia": {
+        "precision": 0.8181818181818182,
+        "recall": 1.0,
+        "f1-score": 0.9,
+        "support": 9.0
+      },
+      "Dodda Ganesh": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Eknath Solkar": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8888888888888888,
+        "support": 9.0
+      },
+      "Ekta Bisht": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      },
+      "Faiz Fazal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Farokh Engineer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Gagan Khoda": {
+        "precision": 0.5555555555555556,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.5555555555555556,
+        "support": 9.0
+      },
+      "Gautam Gambhir": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Ghulam Parkar": {
+        "precision": 0.7142857142857143,
+        "recall": 0.625,
+        "f1-score": 0.6666666666666666,
+        "support": 8.0
+      },
+      "Gopal Bose": {
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.875,
+        "support": 9.0
+      },
+      "Gopal Sharma": {
+        "precision": 0.15384615384615385,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.18181818181818182,
+        "support": 9.0
+      },
+      "Gouher Sultana": {
+        "precision": 0.5555555555555556,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.625,
+        "support": 7.0
+      },
+      "Gundappa Viswanath": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "Gurkeerat Singh": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8888888888888888,
+        "support": 9.0
+      },
+      "Gursharan Singh": {
+        "precision": 0.5555555555555556,
+        "recall": 1.0,
+        "f1-score": 0.7142857142857143,
+        "support": 10.0
+      },
+      "Gyanendra Pandey": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 8.0
+      },
+      "Harbhajan Singh1": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "Hardik Pandya": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "Harleen Deol": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1-score": 0.9333333333333333,
+        "support": 8.0
+      },
+      "Harmanpreet Kaur": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 8.0
+      },
+      "Harvinder Singh": {
+        "precision": 0.875,
+        "recall": 0.7,
+        "f1-score": 0.7777777777777778,
+        "support": 10.0
+      },
+      "Hemang Badani": {
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.875,
+        "support": 9.0
+      },
+      "Hrishikesh Kanitkar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Irfan Pathan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Ishan Kishan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Ishant Sharma": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1-score": 0.8571428571428571,
+        "support": 10.0
+      },
+      "Jacob Martin": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1-score": 0.8421052631578947,
+        "support": 10.0
+      },
+      "Jai Yadav": {
+        "precision": 0.5,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.5263157894736842,
+        "support": 9.0
+      },
+      "Jasprit Bumrah": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "Jatin Paranjpe": {
+        "precision": 0.6666666666666666,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.5333333333333333,
+        "support": 9.0
+      },
+      "Javagal Srinath": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 10.0
+      },
+      "Jaya Sharma": {
+        "precision": 0.4444444444444444,
+        "recall": 1.0,
+        "f1-score": 0.6153846153846154,
+        "support": 8.0
+      },
+      "Jayant Yadav": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Jaydev Unadkat": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Jemimah Rodrigues": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      },
+      "Jhulan Goswami": {
+        "precision": 0.7777777777777778,
+        "recall": 1.0,
+        "f1-score": 0.875,
+        "support": 7.0
+      },
+      "Joginder Sharma": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 10.0
+      },
+      "KL Rahul": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "Kapil Dev": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Karn Sharma": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Karsan Ghavri": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Karu Jain": {
+        "precision": 0.3076923076923077,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.4,
+        "support": 7.0
+      },
+      "Karun Nair": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Kavita Roy": {
+        "precision": 0.6666666666666666,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.4,
+        "support": 7.0
+      },
+      "Kedar Jadhav": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Khaleel Ahmed": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Kiran More": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Kirti Azad": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Krishnappa Gowtham": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Krunal Pandya": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Kuldeep Yadav": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Lakshmipathy Balaji": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Lalchand Rajput": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Laxman Sivaramakrishnan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Laxmi Ratan Shukla": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "M. S. K. Prasad": {
+        "precision": 0.875,
+        "recall": 0.7,
+        "f1-score": 0.7777777777777778,
+        "support": 10.0
+      },
+      "M. Venkataramana": {
+        "precision": 0.75,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8,
+        "support": 7.0
+      },
+      "M.S. Dhoni1": {
+        "precision": 0.2777777777777778,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.37037037037037035,
+        "support": 9.0
+      },
+      "MS Dhoni": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 10.0
+      },
+      "Madan Lal": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 9.0
+      },
+      "Madhuri Mehta": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1-score": 0.9333333333333333,
+        "support": 8.0
+      },
+      "Mamata Kanojia": {
+        "precision": 0.375,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.4,
+        "support": 7.0
+      },
+      "Maninder Singh": {
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1-score": 0.8235294117647058,
+        "support": 10.0
+      },
+      "Manish Pandey": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Manoj Prabhakar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Manoj Tiwary": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Manpreet Gony": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 10.0
+      },
+      "Mansi Joshi": {
+        "precision": 0.6363636363636364,
+        "recall": 0.875,
+        "f1-score": 0.7368421052631579,
+        "support": 8.0
+      },
+      "Mayank Agarwal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Meghna Singh": {
+        "precision": 0.45454545454545453,
+        "recall": 0.625,
+        "f1-score": 0.5263157894736842,
+        "support": 8.0
+      },
+      "Mohammad Azharuddin": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Mohammad Kaif": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Mohammed Shami": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Mohammed Siraj": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Mohinder Amarnath": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Mohit Sharma": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Mona Meshram": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "Monica Patel": {
+        "precision": 0.7777777777777778,
+        "recall": 0.875,
+        "f1-score": 0.8235294117647058,
+        "support": 8.0
+      },
+      "Monica Sumra": {
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1-score": 0.6666666666666666,
+        "support": 8.0
+      },
+      "Munaf Patel": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Murali Kartik": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Murali Vijay": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Naman Ojha": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Narendra Hirwani": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Navdeep Saini": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Navjot Singh Sidhu": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Nayan Mongia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Neha Tanwar": {
+        "precision": 0.4,
+        "recall": 0.75,
+        "f1-score": 0.5217391304347826,
+        "support": 8.0
+      },
+      "Nidhi Buley": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 8.0
+      },
+      "Nikhil Chopra": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Nilesh Kulkarni": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1-score": 0.8421052631578947,
+        "support": 10.0
+      },
+      "Niranjana Nagarajan": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1-score": 0.9333333333333333,
+        "support": 8.0
+      },
+      "Nitish Rana": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Noel David": {
+        "precision": 0.7,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.7368421052631579,
+        "support": 9.0
+      },
+      "Nooshin Al Khadeer": {
+        "precision": 0.5,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.631578947368421,
+        "support": 7.0
+      },
+      "Nuzhat Parween": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1-score": 0.875,
+        "support": 8.0
+      },
+      "Pankaj Dharmani": {
+        "precision": 0.5384615384615384,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.6363636363636364,
+        "support": 9.0
+      },
+      "Pankaj Singh": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1-score": 0.8421052631578947,
+        "support": 10.0
+      },
+      "Paras Mhambrey": {
+        "precision": 0.7272727272727273,
+        "recall": 0.8,
+        "f1-score": 0.7619047619047619,
+        "support": 10.0
+      },
+      "Parthasarathy Sharma": {
+        "precision": 0.5555555555555556,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.5555555555555556,
+        "support": 9.0
+      },
+      "Parthiv Patel": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Parvez Rasool": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Piyush Chawla": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Pochiah Krishnamurthy": {
+        "precision": 0.4,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.2857142857142857,
+        "support": 9.0
+      },
+      "Pooja Vastrakar": {
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.8333333333333334,
+        "support": 7.0
+      },
+      "Poonam Raut": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1-score": 0.9333333333333333,
+        "support": 8.0
+      },
+      "Poonam Yadav": {
+        "precision": 0.7777777777777778,
+        "recall": 0.875,
+        "f1-score": 0.8235294117647058,
+        "support": 8.0
+      },
+      "Pragyan Ojha": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Prashant Vaidya": {
+        "precision": 0.625,
+        "recall": 0.5,
+        "f1-score": 0.5555555555555556,
+        "support": 10.0
+      },
+      "Prasidh Krishna": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Praveen Kumar": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Pravin Amre": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Preeti Bose": {
+        "precision": 0.3333333333333333,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.3076923076923077,
+        "support": 7.0
+      },
+      "Preeti Dimri": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1-score": 0.875,
+        "support": 8.0
+      },
+      "Prithvi Shaw": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Priya Punia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      },
+      "Priyanka Roy": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1-score": 0.9333333333333333,
+        "support": 8.0
+      },
+      "R. P. Singh": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "Radha Yadav": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      },
+      "Rahul Chahar": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Rahul Dravid2": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "Rahul Sanghvi": {
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1-score": 0.5714285714285714,
+        "support": 10.0
+      },
+      "Rahul Sharma": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Rajesh Chauhan": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Rajeshwari Gayakwad": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 8.0
+      },
+      "Rajeshwari Goyal": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1-score": 0.9333333333333333,
+        "support": 8.0
+      },
+      "Rajinder Ghai": {
+        "precision": 1.0,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.7142857142857143,
+        "support": 9.0
+      },
+      "Raju Kulkarni": {
+        "precision": 0.4444444444444444,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.4444444444444444,
+        "support": 9.0
+      },
+      "Raman Lamba": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Ramesh Powar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Randhir Singh": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 8.0
+      },
+      "Rasanara Parwin": {
+        "precision": 1.0,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.6,
+        "support": 7.0
+      },
+      "Rashid Patel": {
+        "precision": 0.25,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.23529411764705882,
+        "support": 9.0
+      },
+      "Ravi Bishnoi": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Ravi Kalpana": {
+        "precision": 0.46153846153846156,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.6,
+        "support": 7.0
+      },
+      "Ravichandran Ashwin": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Ravindra Jadeja": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Reema Malhotra": {
+        "precision": 0.7777777777777778,
+        "recall": 0.875,
+        "f1-score": 0.8235294117647058,
+        "support": 8.0
+      },
+      "Reetinder Singh Sodhi": {
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1-score": 0.6666666666666666,
+        "support": 10.0
+      },
+      "Renuka Singh": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 8.0
+      },
+      "Richa Ghosh": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1-score": 0.7692307692307693,
+        "support": 8.0
+      },
+      "Rishabh Pant": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "Rishi Dhawan": {
+        "precision": 0.7692307692307693,
+        "recall": 1.0,
+        "f1-score": 0.8695652173913043,
+        "support": 10.0
+      },
+      "Ritu Dhrub": {
+        "precision": 0.25,
+        "recall": 0.14285714285714285,
+        "f1-score": 0.18181818181818182,
+        "support": 7.0
+      },
+      "Robin Singh": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Robin Uthappa": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Roger Binny": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Rohan Gavaskar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Rohit Sharma": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Rumeli Dhar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      },
+      "Ruturaj Gaikwad": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "S. Sreesanth": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Saba Karim": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Sabbhineni Meghana": {
+        "precision": 0.8,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.6666666666666666,
+        "support": 7.0
+      },
+      "Sachin Tendulkar": {
+        "precision": 0.625,
+        "recall": 1.0,
+        "f1-score": 0.7692307692307693,
+        "support": 10.0
+      },
+      "Sadagoppan Ramesh": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Sadanand Viswanath": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 10.0
+      },
+      "Sairaj Bahutule": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Salil Ankola": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Samantha Lobatto": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1-score": 0.7692307692307693,
+        "support": 8.0
+      },
+      "Sameer Dighe": {
+        "precision": 0.7777777777777778,
+        "recall": 0.7,
+        "f1-score": 0.7368421052631579,
+        "support": 10.0
+      },
+      "Sandeep Patil": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Sanjay Bangar": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Sanjay Manjrekar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Sanjay Raul": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571428571428571,
+        "support": 9.0
+      },
+      "Sanjeev Sharma": {
+        "precision": 0.7272727272727273,
+        "recall": 0.8,
+        "f1-score": 0.7619047619047619,
+        "support": 10.0
+      },
+      "Sanju Samson": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Saradindu Mukherjee": {
+        "precision": 0.5833333333333334,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.6666666666666666,
+        "support": 9.0
+      },
+      "Sarandeep Singh": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8888888888888888,
+        "support": 9.0
+      },
+      "Saurabh Tiwary": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Seema Pujare": {
+        "precision": 1.0,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.7272727272727273,
+        "support": 7.0
+      },
+      "Shafali Verma": {
+        "precision": 0.7777777777777778,
+        "recall": 0.875,
+        "f1-score": 0.8235294117647058,
+        "support": 8.0
+      },
+      "Shahbaz Ahmed": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 10.0
+      },
+      "Shardul Thakur": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Shikha Pandey": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1-score": 0.9411764705882353,
+        "support": 8.0
+      },
+      "Shikhar Dhawan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Shilpa Gupta": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 6.0
+      },
+      "Shiv Sunder Das": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Shivam Dube": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1-score": 0.9473684210526315,
+        "support": 9.0
+      },
+      "Shivlal Yadav": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Shreyas Iyer": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Shubhlakshmi Sharma": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 8.0
+      },
+      "Shubman Gill": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Siddarth Kaul": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Simran Bahadur": {
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1-score": 0.6666666666666666,
+        "support": 8.0
+      },
+      "Smriti Mandhana": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1-score": 0.9411764705882353,
+        "support": 8.0
+      },
+      "Sneh Rana": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9230769230769231,
+        "support": 7.0
+      },
+      "Sneha Deepthi": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1-score": 0.9411764705882353,
+        "support": 8.0
+      },
+      "Snehal Pradhan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      },
+      "Soni Yadav": {
+        "precision": 0.7142857142857143,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.7142857142857143,
+        "support": 7.0
+      },
+      "Soniya Dabir": {
+        "precision": 0.8,
+        "recall": 0.5,
+        "f1-score": 0.6153846153846154,
+        "support": 8.0
+      },
+      "Sourav Ganguly1": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Sravanthi Naidu": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 8.0
+      },
+      "Sridharan Sriram": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Srinivasaraghavan Venkataraghavan": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 10.0
+      },
+      "Stuart Binny": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Subramaniam Badrinath": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Subroto Banerjee": {
+        "precision": 0.7142857142857143,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.625,
+        "support": 9.0
+      },
+      "Sudeep Tyagi": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Sudhakar Rao": {
+        "precision": 0.6,
+        "recall": 0.9,
+        "f1-score": 0.72,
+        "support": 10.0
+      },
+      "Sudhir Naik": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Sujith Somasunder": {
+        "precision": 0.7777777777777778,
+        "recall": 0.7,
+        "f1-score": 0.7368421052631579,
+        "support": 10.0
+      },
+      "Sukanya Parida": {
+        "precision": 0.5714285714285714,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.5714285714285714,
+        "support": 7.0
+      },
+      "Sulakshana Naik": {
+        "precision": 0.7272727272727273,
+        "recall": 1.0,
+        "f1-score": 0.8421052631578947,
+        "support": 8.0
+      },
+      "Sunetra Paranjpe": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 7.0
+      },
+      "Sunil Gavaskar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Sunil Joshi": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Suresh Raina": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Surinder Amarnath": {
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1-score": 0.8235294117647058,
+        "support": 10.0
+      },
+      "Surinder Khanna": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 10.0
+      },
+      "Suru Nayak": {
+        "precision": 0.7272727272727273,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8,
+        "support": 9.0
+      },
+      "Suryakumar Yadav": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Sushma Verma": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1-score": 0.7692307692307693,
+        "support": 8.0
+      },
+      "Swagatika Rath": {
+        "precision": 0.2,
+        "recall": 0.14285714285714285,
+        "f1-score": 0.16666666666666666,
+        "support": 7.0
+      },
+      "Syed Abid Ali": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Syed Kirmani": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "T. A. Sekhar": {
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1-score": 0.7142857142857143,
+        "support": 8.0
+      },
+      "T. E. Srinivasan": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6,
+        "f1-score": 0.631578947368421,
+        "support": 10.0
+      },
+      "T. Natarajan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Taniya Bhatia": {
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.8333333333333334,
+        "support": 7.0
+      },
+      "Thirunavukkarasu Kumaran": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6,
+        "f1-score": 0.631578947368421,
+        "support": 10.0
+      },
+      "Thirush Kamini": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "Tinu Yohannan": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Umesh Yadav": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Utpal Chatterjee": {
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1-score": 0.8333333333333334,
+        "support": 10.0
+      },
+      "V. B. Chandrasekhar": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 10.0
+      },
+      "V. R. V. Singh": {
+        "precision": 0.7272727272727273,
+        "recall": 0.8,
+        "f1-score": 0.7619047619047619,
+        "support": 10.0
+      },
+      "V. V. S. Laxman": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Varsha Raffel": {
+        "precision": 0.5,
+        "recall": 0.625,
+        "f1-score": 0.5555555555555556,
+        "support": 8.0
+      },
+      "Varun Aaron": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Veda Krishnamurthy": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1-score": 0.9411764705882353,
+        "support": 8.0
+      },
+      "Vellaswamy Vanitha": {
+        "precision": 1.0,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.4444444444444444,
+        "support": 7.0
+      },
+      "Venkatapathy Raju": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Venkatesh Iyer": {
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1-score": 0.7142857142857143,
+        "support": 8.0
+      },
+      "Venkatesh Prasad": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Vijay Bharadwaj": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 10.0
+      },
+      "Vijay Dahiya": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Vijay Shankar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Vijay Yadav": {
+        "precision": 0.6923076923076923,
+        "recall": 0.9,
+        "f1-score": 0.782608695652174,
+        "support": 10.0
+      },
+      "Vikram Rathour": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Vinay Kumar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 9.0
+      },
+      "Vinod Kambli": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Virat Kohli": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1-score": 0.95,
+        "support": 20.0
+      },
+      "Virender Sehwag2": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "Vivek Razdan": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6,
+        "f1-score": 0.631578947368421,
+        "support": 10.0
+      },
+      "Washington Sundar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Wasim Jaffer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Woorkeri Raman": {
+        "precision": 0.75,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7058823529411765,
+        "support": 9.0
+      },
+      "Wriddhiman Saha": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Yalaka Venugopal Rao": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Yashpal Sharma": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Yastika Bhatia": {
+        "precision": 1.0,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.7272727272727273,
+        "support": 7.0
+      },
+      "Yograj Singh": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Yusuf Pathan": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Yuvraj Singh1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Yuzvendra Chahal": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "Zaheer Khan1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "accuracy": 0.8683951427633738,
+      "macro avg": {
+        "precision": 0.8764019245500726,
+        "recall": 0.8558923672349598,
+        "f1-score": 0.8562050473001009,
+        "support": 3047.0
+      },
+      "weighted avg": {
+        "precision": 0.8876349892677429,
+        "recall": 0.8683951427633738,
+        "f1-score": 0.8690970353185467,
+        "support": 3047.0
+      }
+    },
+    "note": "Hold-out 20%. Flipped copies of a photo may land in both splits, so this can be optimistic."
+  },
+  "train_seconds": 669.3,
+  "threshold": 0.363
+}
