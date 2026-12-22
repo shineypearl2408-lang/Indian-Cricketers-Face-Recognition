@@ -121,7 +121,7 @@ Indian-Cricketers-Face-Recognition/
 
 The application is deployed using **Streamlit Community Cloud**, with its source code maintained on GitHub.
 
-**Live Application:** [Try Cricket Vision](https://indian-cricketers-face-recognition-d9oi cbeu9pth3u8w7px2v.streamlit.app/)
+**Live Application:** [Try Cricket Vision](https://indian-cricketers-face-recognition-d9oiicbeu9pth3u8w7px2v.streamlit.app/)
 
 **Source Code:** [View GitHub Repository](https://github.com/shineypearl2408-lang/Indian-Cricketers-Face-Recognition)
 
